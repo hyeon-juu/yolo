@@ -1,0 +1,13 @@
+train: D:\torch\data\train\images
+val: D:\torch\data\valid\images
+test: D:\torch\data\test\images
+
+nc: 3
+names: ['Helmet', 'No Helmet','Vest']
+
+roboflow:
+  workspace: helmet-tf
+  project: safety-helmet-4mhdt
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/helmet-tf/safety-helmet-4mhdt/dataset/4

@@ -1,0 +1,13 @@
+train: D:\torch\data2_copy\train\images
+val: D:\torch\data2_copy\valid\images
+test: D:\torch\data2_copy\test\images
+
+nc: 4
+names: ['Helmet', 'No-Helmet', 'Vest', 'No-Vest']
+
+roboflow:
+  workspace: harami-s16sl
+  project: vest-htekl
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/harami-s16sl/vest-htekl/dataset/1

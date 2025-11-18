@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 26
+names: ['0', '1', '2', '3', '4', 'Glass', 'Gloves', 'Goggles', 'Helmet', 'No-Helmet', 'No-Vest', 'Person', 'Reflective-Vest', 'Safety-Boot', 'Safety-Vest', 'Vest', 'Yelek', 'helmet', 'no helmet', 'no vest', 'no_helmet', 'no_vest', 'protective_suit', 'safety vest - v1 2023-11-19 5-12pm', 'vest', 'worker']
+
+roboflow:
+  workspace: harami-s16sl
+  project: vest-htekl
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/harami-s16sl/vest-htekl/dataset/1
